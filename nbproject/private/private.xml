@@ -11,13 +11,16 @@
             <file>file:/D:/Internship/WebBank/src/java/ToggleAccountStatusServlet.java</file>
             <file>file:/D:/Internship/WebBank/web/managerDashboard.jsp</file>
             <file>file:/D:/Internship/WebBank/src/java/newAccountServlet.java</file>
+            <file>file:/D:/Internship/WebBank/src/java/transactionServlet.java</file>
             <file>file:/D:/Internship/WebBank/src/java/newBranchServlet.java</file>
             <file>file:/D:/Internship/WebBank/web/createManager.jsp</file>
             <file>file:/D:/Internship/WebBank/src/conf/MANIFEST.MF</file>
             <file>file:/D:/Internship/WebBank/src/java/DataBase/dbConnection.java</file>
             <file>file:/D:/Internship/WebBank/src/java/newCustomerServlet.java</file>
+            <file>file:/D:/Internship/WebBank/web/MakeTransaction.jsp</file>
             <file>file:/D:/Internship/WebBank/web/createAccount.jsp</file>
             <file>file:/D:/Internship/WebBank/src/java/managerReportServlet.java</file>
+            <file>file:/D:/Internship/WebBank/web/customerDashboard.jsp</file>
             <file>file:/D:/Internship/WebBank/src/java/updateCustomerServlet.java</file>
             <file>file:/D:/Internship/WebBank/web/login.jsp</file>
         </group>
