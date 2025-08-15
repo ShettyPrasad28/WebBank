@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/D:/Internship/WebBank/src/java/LogoutServlet.java</file>
+            <file>file:/D:/Internship/WebBank/src/java/newManagerServlet.java</file>
+            <file>file:/D:/Internship/WebBank/web/adminDashboard.jsp</file>
+            <file>file:/D:/Internship/WebBank/web/META-INF/context.xml</file>
+            <file>file:/D:/Internship/WebBank/src/java/AuthServlet.java</file>
+            <file>file:/D:/Internship/WebBank/src/java/ToggleAccountStatusServlet.java</file>
+            <file>file:/D:/Internship/WebBank/web/managerDashboard.jsp</file>
+            <file>file:/D:/Internship/WebBank/src/java/newAccountServlet.java</file>
+            <file>file:/D:/Internship/WebBank/src/java/newBranchServlet.java</file>
+            <file>file:/D:/Internship/WebBank/web/createManager.jsp</file>
+            <file>file:/D:/Internship/WebBank/src/conf/MANIFEST.MF</file>
+            <file>file:/D:/Internship/WebBank/src/java/DataBase/dbConnection.java</file>
+            <file>file:/D:/Internship/WebBank/src/java/newCustomerServlet.java</file>
+            <file>file:/D:/Internship/WebBank/web/createAccount.jsp</file>
+            <file>file:/D:/Internship/WebBank/src/java/managerReportServlet.java</file>
+            <file>file:/D:/Internship/WebBank/src/java/updateCustomerServlet.java</file>
+            <file>file:/D:/Internship/WebBank/web/login.jsp</file>
+        </group>
+    </open-files>
+</project-private>
